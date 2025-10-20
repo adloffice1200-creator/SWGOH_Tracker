@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWGoH Farm Tracker Aprimorado</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <h1>SWGoH Farm Tracker Aprimorado</h1>
+
+        <div id="ally-input-area">
+            <label for="ally-code">Digite seu Código de Aliado SWGoH:</label>
+            <input type="text" id="ally-code" placeholder="Ex: 123-456-789">
+            <button id="load-data">Carregar Progresso</button>
+        </div>
+
+        <h2>Seus Objetivos de Farm</h2>
+        
+        <table id="farm-tracker">
+            <thead>
+                <tr>
+                    <th>Personagem / Nave</th>
+                    <th>Requisito Mínimo</th>
+                    <th>Seu Progresso</th>
+                    <th>% Concluído</th>
+                    <th>Ação Sugerida</th>
+                </tr>
+            </thead>
+            <tbody id="tracker-body">
+                <tr><td colspan="5" style="text-align: center;">Carregando dados fictícios...</td></tr>
+            </tbody>
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

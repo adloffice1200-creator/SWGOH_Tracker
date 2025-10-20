@@ -1,0 +1,5 @@
+# Exclui a pasta do Node.js
+node_modules/
+# Exclui arquivos de log e cache
+npm-debug.log
+.DS_Store
